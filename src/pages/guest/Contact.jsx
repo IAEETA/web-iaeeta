@@ -36,7 +36,7 @@ export default function Contact() {
     setStatus({ type: '', text: '' });
 
     try {
-      const serviceID = 'service_6lb97nj';
+      const serviceID = 'service_gsv46o5';
       const templateID = 'template_m23kr9u';
       const publicKey = 'BFst2tYd8Z_Mgd0Sg';
 
@@ -45,14 +45,14 @@ export default function Contact() {
         from_email: formData.email, 
         subject: formData.subject,  
         message: formData.message,  
-        to_email: 'viqa004@gmail.com'
+        to_email: 'iaeeta.pekanbaru@gmail.com'
       };
 
       await emailjs.send(serviceID, templateID, templateParams, publicKey);
 
       setStatus({
         type: 'success',
-        text: 'Pesan berhasil dikirim! Laporan Anda telah masuk ke email viqa004@gmail.com.'
+        text: 'Pesan berhasil dikirim! Laporan Anda telah masuk ke email iaeeta.pekanbaru@gmail.com.'
       });
 
       setFormData({ name: '', email: '', subject: '', message: '' });
@@ -108,7 +108,7 @@ export default function Contact() {
               <div className="info-icon">📧</div>
               <div>
                 <h3>Email Resmi</h3>
-                <p>viqa004@gmail.com</p>
+                <p>iaeeta.pekanbaru@gmail.com</p>
               </div>
             </div>
           </div>
